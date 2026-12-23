@@ -6,9 +6,9 @@ Work page categories are the eight labels in `src/data/portfolio.ts`. Each top-l
 
 ## Totals
 
-- Folders: 370
-- Files: 1501
-- Top-level folders: 63
+- Folders: 369
+- Files: 1498
+- Top-level folders: 62
 - Files sitting directly in `zain-drive/`: 1
 
 A folder is any directory inside `zain-drive`. The `zain-drive` directory itself is not included in the folder total. A project is one top-level folder. A project folder count includes that folder and every folder inside it. A project file count is every file inside it.
@@ -23,7 +23,7 @@ Entries under each project are ordered folders first, then files, A to Z, case-i
 | Character Rigging & Animation | `character-rigging` | 6 | 54 | 101 |
 | Product Modeling & Visualization | `product-modeling` | 8 | 31 | 126 |
 | Product Animation & Exploded Views | `product-animation` | 15 | 29 | 77 |
-| Unreal Engine | `unreal` | 3 | 14 | 29 |
+| Unreal Engine | `unreal` | 2 | 13 | 26 |
 | Architectural Visualization | `architecture` | 11 | 91 | 499 |
 | AI-Assisted Video & Animation | `ai-video` | 0 | 0 | 0 |
 | 2D Animation & Motion Design | `motion-2d` | 15 | 28 | 71 |
@@ -35,11 +35,11 @@ These folders contain more than one kind of work. The whole folder is listed onc
 
 3D model is kept whole under 3D Modeling & Character Modeling, including 2D to 3D toy_ and Toy animation.mp4. The folder also holds product, vehicle, prop, and clothing stills. Book and camera stills from it remain on the separate product-stills page.
 
-Rachel Rig is character rigs (idle, cop, female, male). The Work page publishes those clips as Unreal Engine integration, and the category Unreal Engine & VR is the closer published home for this folder. Gun rig Unreal stays inside Rigging Stuff, and Unreal Demo with CGI_ stays inside Character Animation2, because those parents are rigging and character animation.
+Unreal character rigs is character rigs (idle, cop, female, male). The Work page publishes those clips as Unreal Engine integration, and the category Unreal Engine & VR is the closer published home for this folder. Gun rig Unreal stays inside Rigging Stuff, and Unreal Demo with CGI_ stays inside Character Animation2, because those parents are rigging and character animation.
 
 Environment includes buildings, streets, and game environments, plus a 2D pixel-art set and a logo clip. The stills are environment and architecture work, so the folder is under Architectural Visualization. Architectural Game assets are low-poly and medieval building stills, so they are under Architectural Visualization. Waterfall is two environment clips and is under the same category.
 
-Game assets_ is still images for a mystery-game set, Revenants Soul_, and a strategy-card UI. The Work page files game-art stills under 2D Animation & Motion Design, so this folder is there. Mascot is a still and a graphic-work PDF, so it is there as well. Web Based is a single shoe-model clip, under Product Modeling & Visualization. Stadium unity work includes an Unreal Editor recording, so it is under Unreal Engine.
+Game assets_ is still images for a mystery-game set, Revenants Soul_, and a strategy-card UI. The Work page files game-art stills under 2D Animation & Motion Design, so this folder is there. Mascot is a still and a graphic-work PDF, so it is there as well. Web Based is a single shoe-model clip, under Product Modeling & Visualization.
 
 No folder in this drive is an AI set. AI-Assisted Video & Animation is an existing Work page category and is empty here. Showreel and Stinkin_Awesome_4K-001.mp4 do not name a discipline, so they are unmapped rather than placed in a category.
 
@@ -725,7 +725,6 @@ Work page id: `character-modeling`. Projects: 4. Folders: 121. Files: 595.
     - 2.jpg
     - 3.jpg
     - 3D Character - Robot.mp4
-    - 4.jpg
     - 5.jpg
   - Superhero/
     - 1.webp
@@ -818,7 +817,7 @@ Work page id: `character-rigging`. Projects: 6. Folders: 54. Files: 101.
     - short cinematic superhero.mp4
   - Unreal Demo with CGI_/
     - Rendering demo.mp4
-- Damir_s work/ — 5 folders, 25 files
+- Character cleanup and rigging/ — 5 folders, 25 files
   - Final project/
     - animation V2.mp4
     - Animation.mp4
@@ -848,7 +847,7 @@ Work page id: `character-rigging`. Projects: 6. Folders: 54. Files: 101.
     - image - 2026-03-25T093042.351.png
     - reference.png
   - Final final.mp4
-- Kourtnee 3D animation/ — 7 folders, 14 files
+- Clothing rig animation/ — 7 folders, 14 files
   - Clothing/
     - Reference/
       - 1.webp
@@ -905,7 +904,7 @@ Work page id: `character-rigging`. Projects: 6. Folders: 54. Files: 101.
       - cartoon hand model and rigging design.mp4
   - Tiger rig/
     - Tiger Rig.mp4
-- Sergio_s work/ — 4 folders, 17 files
+- Prison character animation/ — 4 folders, 17 files
   - GLB files/
     - CuerpoHombreA1_combat_A_Pose.glb
     - CuerpoHombreA1_combat_Attack_Blade_Animation.glb
@@ -1120,7 +1119,7 @@ Work page id: `product-animation`. Projects: 15. Folders: 29. Files: 77.
   - Storyboarding (2).pdf
 - Dice animation/ — 1 folder, 1 file
   - Dice roll.mp4
-- Dorcas Med animation/ — 9 folders, 35 files
+- Medical product animation/ — 9 folders, 35 files
   - MedBead 1 stills/
     - MedBeads1_Sec_01.png
     - MedBeads1_Sec_1-18.png
@@ -1202,19 +1201,15 @@ Work page id: `product-animation`. Projects: 15. Folders: 29. Files: 77.
 
 ## Unreal Engine
 
-Work page id: `unreal-vr`. Projects: 3. Folders: 14. Files: 29.
+Work page id: `unreal-vr`. Projects: 2. Folders: 13. Files: 26.
 
-- Rachel Rig/ — 2 folders, 5 files
+- Unreal character rigs/ — 2 folders, 5 files
   - Idle rig/
     - Idle animation.mp4
     - Rig point.png
   - Cop (1).mp4
   - Female.mp4
   - Male.mp4
-- Stadium unity work/ — 1 folder, 3 files
-  - HighresScreenshot00000.png
-  - HighresScreenshot00001.png
-  - SportsStadium - Unreal Editor 2026-03-27 14-52-30.mp4
 - VR work/ — 11 folders, 21 files
   - 3D develop for game_/
     - video.mp4
@@ -1975,7 +1970,7 @@ None. Every file opened for reading, and every folder enumerated.
 
 ## Duplicate filenames
 
-Same file name in more than one path. 1215 files across 34 names. Each of these paths is listed once in the hierarchy above. Numbered stills such as `1.jpg` and `1.webp` account for most of this list.
+Same file name in more than one path. 1214 files across 34 names. Each of these paths is listed once in the hierarchy above. Numbered stills such as `1.jpg` and `1.webp` account for most of this list.
 
 ### 1.jpeg
 
@@ -2171,7 +2166,7 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 - `Jewelry/Earrings/1.webp`
 - `Jewelry/Rings/1.webp`
 - `Jewelry/Rings_/1.webp`
-- `Kourtnee 3D animation/Clothing/Reference/1.webp`
+- `Clothing rig animation/Clothing/Reference/1.webp`
 - `Packaging/cookie pouch/1.webp`
 - `Packaging/Food Package/1.webp`
 - `Packaging/sachet package/1.webp`
@@ -2424,7 +2419,7 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 - `Interior & Exterior/Interior/Luxury Lounge/2.webp`
 - `Interior & Exterior/Villa Interior-Exterior/2.webp`
 - `Jewelry/Rings/2.webp`
-- `Kourtnee 3D animation/Clothing/Reference/2.webp`
+- `Clothing rig animation/Clothing/Reference/2.webp`
 - `Packaging/Sauce Pouch/2.webp`
 - `Packaging/Takeaway bag/2.webp`
 - `Rigging Stuff/EPIC RIGGING/Models/2.webp`
@@ -2622,7 +2617,7 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 - `Interior & Exterior/Interior/Luxury Lounge/3.webp`
 - `Interior & Exterior/Villa Interior-Exterior/3.webp`
 - `Jewelry/Rings/3.webp`
-- `Kourtnee 3D animation/Clothing/Reference/3.webp`
+- `Clothing rig animation/Clothing/Reference/3.webp`
 - `Packaging/Sauce Pouch/3.webp`
 - `Packaging/Takeaway bag/3.webp`
 - `Rigging Stuff/EPIC RIGGING/Models/3.webp`
@@ -2634,7 +2629,7 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 
 ### 4.jpg
 
-102 files.
+101 files.
 
 - `3D model/Book/4.jpg`
 - `3D model/Camera/4.jpg`
@@ -2701,7 +2696,6 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 - `Character Models/Construction worker/4.jpg`
 - `Character Models/Medical Anatomy/4.jpg`
 - `Character Models/Realistic Male Face/4.jpg`
-- `Character Models/Sci-fi Character/4.jpg`
 - `Character Models/Superhero/4.jpg`
 - `Emoji reaction/4.jpg`
 - `Environment/G Enviroment/Abandoned Room Low-poly_/4.jpg`
@@ -2806,7 +2800,7 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 - `Interior & Exterior/Interior/Luxury Lounge/4.webp`
 - `Interior & Exterior/Villa Interior-Exterior/4.webp`
 - `Jewelry/Rings/4.webp`
-- `Kourtnee 3D animation/Clothing/4.webp`
+- `Clothing rig animation/Clothing/4.webp`
 - `Packaging/Sauce Pouch/4.webp`
 - `Packaging/Takeaway bag/4.webp`
 - `Rigging Stuff/EPIC RIGGING/Models/4.webp`
@@ -3318,49 +3312,49 @@ Same file name in more than one path. 1215 files across 34 names. Each of these 
 2 files.
 
 - `Character Animation2/Idle animations/Idle animation.mp4`
-- `Rachel Rig/Idle rig/Idle animation.mp4`
+- `Unreal character rigs/Idle rig/Idle animation.mp4`
 
 ### image (13).png
 
 2 files.
 
-- `Damir_s work/Modelling/image (13).png`
-- `Damir_s work/MODELS/image (13).png`
+- `Character cleanup and rigging/Modelling/image (13).png`
+- `Character cleanup and rigging/MODELS/image (13).png`
 
 ### image (14).png
 
 2 files.
 
-- `Damir_s work/Modelling/image (14).png`
-- `Damir_s work/MODELS/image (14).png`
+- `Character cleanup and rigging/Modelling/image (14).png`
+- `Character cleanup and rigging/MODELS/image (14).png`
 
 ### image (17).png
 
 2 files.
 
-- `Damir_s work/Modelling/image (17).png`
-- `Damir_s work/MODELS/image (17).png`
+- `Character cleanup and rigging/Modelling/image (17).png`
+- `Character cleanup and rigging/MODELS/image (17).png`
 
 ### image (25).png
 
 2 files.
 
-- `Damir_s work/Modelling/image (25).png`
-- `Damir_s work/MODELS/image (25).png`
+- `Character cleanup and rigging/Modelling/image (25).png`
+- `Character cleanup and rigging/MODELS/image (25).png`
 
 ### image (31).png
 
 2 files.
 
-- `Damir_s work/Modelling/image (31).png`
-- `Damir_s work/MODELS/image (31).png`
+- `Character cleanup and rigging/Modelling/image (31).png`
+- `Character cleanup and rigging/MODELS/image (31).png`
 
 ### image (34).png
 
 2 files.
 
-- `Damir_s work/Modelling/image (34).png`
-- `Damir_s work/MODELS/image (34).png`
+- `Character cleanup and rigging/Modelling/image (34).png`
+- `Character cleanup and rigging/MODELS/image (34).png`
 
 ## Duplicate folder names
 
@@ -3422,7 +3416,7 @@ Same folder name in more than one path. 16 names. Each folder is listed once in 
 4 folders.
 
 - `Character Models/fantasy character_/Models/`
-- `Damir_s work/MODELS/`
+- `Character cleanup and rigging/MODELS/`
 - `Environment/G Enviroment/Urban Building/Models/`
 - `Rigging Stuff/EPIC RIGGING/Models/`
 
@@ -3460,10 +3454,10 @@ Same folder name in more than one path. 16 names. Each folder is listed once in 
 
 5 folders.
 
-- `Damir_s work/Reference/`
-- `Kourtnee 3D animation/Clothing/Reference/`
-- `Kourtnee 3D animation/reference/`
-- `Sergio_s work/Reference/`
+- `Character cleanup and rigging/Reference/`
+- `Clothing rig animation/Clothing/Reference/`
+- `Clothing rig animation/reference/`
+- `Prison character animation/Reference/`
 - `VR work/Magnus/Reference/`
 
 ### Short animation

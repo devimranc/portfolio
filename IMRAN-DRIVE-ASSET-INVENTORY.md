@@ -35,7 +35,7 @@ Each top-level folder stays in one category.
 
 Character model is the stylized character set already published under 3D Modeling & Character Modeling. It includes the stills and the rig-with-expressions clip, so the folder stays there.
 
-AI character animation, AI Environment, AI product animation, and Rita AI scenes are under AI-Assisted Video & Animation. AI Environment is the rain clip already on the Work page. The two Parasite script documents sit directly in `imran-drive/` and match the Rita AI Parasite scenes, so they are listed in that category rather than inside a folder.
+AI character animation, AI Environment, AI product animation, and AI-assisted Parasite scenes are under AI-Assisted Video & Animation. AI Environment is the rain clip already on the Work page. The two Parasite script documents sit directly in `imran-drive/` and match the AI-assisted Parasite scenes, so they are listed in that category rather than inside a folder.
 
 2D Game Art is the dragon game-art set already published under 2D Animation & Motion Design. Four dragon frames with the same filenames also sit in `imran-drive/` itself, beside AllSocials.WEBP. Motion graphics is the motion-design folder.
 
@@ -117,7 +117,7 @@ Work page id: `ai-video`. Projects: 4. Folders: 8. Files: 21.
   - Furniture.mp4
   - Mobile mount.mp4
   - Shoe commercial.mp4
-- Rita AI scenes/ — 4 folders, 9 files
+- AI-assisted Parasite scenes/ — 4 folders, 9 files
   - Monster/
     - IRONBLOOD EpPov - Monster -FA_1.mp4
     - IRONBLOOD EpPov - Monster -FA.mp4

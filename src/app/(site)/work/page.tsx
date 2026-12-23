@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { WorkCatalog } from "@/components/work/WorkCatalog";
 import { coverMedia, isCategoryId } from "@/data/portfolio";
 import { getWorkProjects } from "@/data/zain-drive";
@@ -19,6 +20,7 @@ function firstParam(value: string | string[] | undefined) {
 export default async function WorkPage({ searchParams }: PageProps) {
   const query = await searchParams;
   const raw = firstParam(query.category);
+  if (raw && !isCategoryId(raw)) redirect("/work");
   const category = raw && isCategoryId(raw) ? raw : "all";
   const projects = getWorkProjects().map((project) => ({
     slug: project.slug,

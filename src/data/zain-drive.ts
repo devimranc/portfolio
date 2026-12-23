@@ -41,14 +41,14 @@ const descriptionSlugByFolder: Record<string, string> = {
 };
 
 const gameCharacterFolders: Record<string, string> = {
-  "damir-project": "Damir_s work",
-  "sergio-project": "Sergio_s work",
-  "character-rigs-for-unreal-engine": "Rachel Rig",
+  "character-cleanup-rigging": "Character cleanup and rigging",
+  "prison-character-animation": "Prison character animation",
+  "character-rigs-for-unreal-engine": "Unreal character rigs",
 };
 
 const gameCharacterGalleryLabels: Partial<Record<string, string>> = {
-  "damir-project": "Character cleanup and rigging",
-  "sergio-project": "Retro MMO character animation",
+  "character-cleanup-rigging": "Character cleanup and rigging",
+  "prison-character-animation": "Retro MMO character animation",
   "character-rigs-for-unreal-engine": "Unreal Engine character rigs",
 };
 
@@ -57,7 +57,7 @@ const foldersPublishedOnCuratedProjects = new Set([
   "2D", // motion-design (Zain 2D clips + Imran motion graphics)
   "Character Animation", // character-animation (merged with Character Animation2)
   "Character Animation2",
-  "Dorcas Med animation", // dorcas-med-animation
+  "Medical product animation", // medical-product-animation
   "Product Installation", // product-animation
   "VR work", // vr-photo-gallery
 ]);
@@ -65,7 +65,6 @@ const foldersPublishedOnCuratedProjects = new Set([
 /** Assigned inventory folders kept on disk but not published as Work cards. */
 const driveFoldersHiddenFromWork = new Set([
   "Christian SaaS explainer",
-  "Stadium unity work",
 ]);
 
 function compareNames(a: string, b: string) {
@@ -596,25 +595,25 @@ function aiAssistedTree(slug: string): GalleryFolder | undefined {
       ],
     };
   }
-  if (slug === "dorcas-med-animation") {
+  if (slug === "medical-product-animation") {
     return readFolder(
-      path.join(driveRoot, "Dorcas Med animation"),
+      path.join(driveRoot, "Medical product animation"),
       "Medical product animation",
-      ["Dorcas Med animation"],
+      ["Medical product animation"],
     );
   }
   return undefined;
 }
 
 function ritaTree(slug: string): GalleryFolder | undefined {
-  if (slug !== "rita-ai-scenes") return undefined;
+  if (slug !== "ai-assisted-parasite-scenes") return undefined;
   return {
     type: "folder",
     name: "AI-assisted Parasite scenes",
     children: [
-      folderSection("Monster", "imran-drive/Rita AI scenes/Monster", () => true),
-      folderSection("Prom", "imran-drive/Rita AI scenes/Prom", () => true),
-      folderSection("Saving the principle", "imran-drive/Rita AI scenes/Saving the principle", () => true),
+      folderSection("Monster", "imran-drive/AI-assisted Parasite scenes/Monster", () => true),
+      folderSection("Prom", "imran-drive/AI-assisted Parasite scenes/Prom", () => true),
+      folderSection("Saving the principle", "imran-drive/AI-assisted Parasite scenes/Saving the principle", () => true),
       {
         type: "folder",
         name: "Scripts",

@@ -1,5 +1,5 @@
-import { LoadingScreen } from "@/components/loading/LoadingScreen";
+import { redirect } from "next/navigation";
 
 export default function LoadingPage() {
-  return <LoadingScreen />;
+  redirect("/");
 }

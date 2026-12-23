@@ -57,7 +57,7 @@ const d = (path: string) => `/data/${path}`;
 
 export const projects: Project[] = [
   {
-    slug: "damir-project",
+    slug: "character-cleanup-rigging",
     title: "Cleanup, Rigging and Procedural Animation",
     category: "game-character",
     summary:
@@ -66,13 +66,13 @@ export const projects: Project[] = [
     media: [
       {
         kind: "image",
-        src: d("zain-drive/Damir_s work/Modelling/image (31).png"),
+        src: d("zain-drive/Character cleanup and rigging/Modelling/image (31).png"),
         alt: "Character model still",
       },
     ],
   },
   {
-    slug: "sergio-project",
+    slug: "prison-character-animation",
     title: "Retro Game Character Animation – The Prison",
     category: "game-character",
     summary:
@@ -84,22 +84,22 @@ export const projects: Project[] = [
     media: [
       {
         kind: "video",
-        src: d("zain-drive/Sergio_s work/Retro Combat reactions/Combat reactions.mp4"),
+        src: d("zain-drive/Prison character animation/Retro Combat reactions/Combat reactions.mp4"),
         alt: "Combat reactions",
       },
     ],
   },
   {
     slug: "character-rigs-for-unreal-engine",
-    title: "Character Rigs for Unreal Engine",
+    title: "Character Rigging and Unreal Engine Integration",
     category: "unreal-vr",
     summary:
-      "I created rigs for character models provided by the client and integrated them into Unreal Engine. The collection includes an idle animation and examples for cop, female, and male characters.",
+      "I created rigs for character models supplied by the client and integrated the characters into Unreal Engine.",
     details: [],
     media: [
       {
         kind: "image",
-        src: d("zain-drive/Rachel Rig/Idle rig/Rig point.png"),
+        src: d("zain-drive/Unreal character rigs/Idle rig/Rig point.png"),
         alt: "Rig point.png",
       },
     ],
@@ -859,7 +859,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "dorcas-med-animation",
+    slug: "medical-product-animation",
     title: "Medical product animation",
     category: "ai-assisted",
     summary:
@@ -870,7 +870,7 @@ export const projects: Project[] = [
     media: [
       {
         kind: "video",
-        src: d("zain-drive/Dorcas Med animation/MedDefender/wounded soldier with blood.mp4"),
+        src: d("zain-drive/Medical product animation/MedDefender/wounded soldier with blood.mp4"),
         alt: "Medical product animation",
       },
       {
@@ -1027,7 +1027,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "rita-ai-scenes",
+    slug: "ai-assisted-parasite-scenes",
     title: "AI-assisted Parasite scenes",
     category: "ai-video",
     summary:
@@ -1036,7 +1036,7 @@ export const projects: Project[] = [
     media: [
       {
         kind: "video",
-        src: d("imran-drive/Rita AI scenes/Monster/Parasite_Ep POV Monster-FA.mp4"),
+        src: d("imran-drive/AI-assisted Parasite scenes/Monster/Parasite_Ep POV Monster-FA.mp4"),
         alt: "Parasite monster episode",
       },
     ],

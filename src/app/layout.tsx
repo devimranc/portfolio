@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Imran Chaudhry — 3D Artist, Animator & Motion Designer",
     template: "%s — Imran Chaudhry",

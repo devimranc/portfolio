@@ -29,7 +29,7 @@ export const zainDescriptions: Record<string, string> = {
   "Christian SaaS explainer":
     "A storyboard PDF for a Christian SaaS explainer.",
   "Dice animation": "A single dice-roll animation.",
-  "Dorcas Med animation":
+  "Medical product animation":
     "Medical product animation with shot clips, stills, a script, and an audio track.",
   "Electric animation":
     "Two electrical clips: a circuit and a switchboard.",
@@ -52,7 +52,7 @@ export const zainDescriptions: Record<string, string> = {
     "Interior and exterior architectural stills, including homes, a villa, and a wilderness house.",
   Jewelry:
     "Earring and ring product stills, with one jewelry animation.",
-  "Kourtnee 3D animation":
+  "Clothing rig animation":
     "Clothing rigs, a jump, and a walk cycle, with reference recordings for the animation.",
   "Landing page":
     "Website motion clips, including a landing page, a 404, and coffee, pizza, cola, and soft-drink sites.",
@@ -84,8 +84,6 @@ export const zainDescriptions: Record<string, string> = {
     "A finished Flicker-Burn logo animation.",
   "Spirit logo animation2":
     "A second pass of the Flicker-Burn logo animation.",
-  "Stadium unity work":
-    "A sports-stadium scene recorded in Unreal Editor, with two high-resolution screenshots.",
   "Stopmotion video": "A stop-motion video.",
   Storyboard:
     "A kids-animation storyboard PDF and a reference photo.",
