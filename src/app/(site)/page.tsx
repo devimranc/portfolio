@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ContactButton } from "@/components/contact/ContactProvider";
 import {
@@ -9,6 +8,7 @@ import {
   ScrollAurora,
 } from "@/components/background";
 import { HeroAmbient } from "@/components/home/HeroAmbient";
+import { HeroVisual } from "@/components/home/HeroVisual";
 import { PracticeMarquee, ServicesTimeline, WorkStack } from "@/components/home/HomeSections";
 import { getWorkProjects } from "@/data/zain-drive";
 import { HomeIntro } from "@/components/home/HomeIntro";
@@ -76,18 +76,9 @@ export default function HomePage() {
     <main data-motion-root>
       <section id="home" data-bg-anchor className="home-hero relative h-[100vh] overflow-hidden">
         <HeroAmbient />
-        <div className="hero-visual" aria-hidden>
-          <Image
-            src="/hero-img.png"
-            alt=""
-            fill
-            priority
-            sizes="(max-width: 767px) 100vw, 46vw"
-            className="hero-visual-img"
-          />
-        </div>
-        <div className="site-wrap relative z-10 flex h-full items-center py-16 md:py-20">
-        <div className="hero-copy grid w-full gap-5">
+        <HeroVisual />
+        <div className="site-wrap relative z-10 flex h-full items-center py-12 md:py-14">
+        <div className="hero-copy grid gap-3 md:gap-4">
         <p className="reveal text-[13px] font-medium tracking-[0.32em] text-white/60" style={{ animationDelay: "0.05s" }}>
           3D ANIMATION · MOTION DESIGN · AI VIDEO
         </p>
@@ -102,7 +93,7 @@ export default function HomePage() {
           Bolingbrook, IL, USA
         </p>
         <p
-          className="reveal max-w-xl text-lg leading-relaxed text-white/75"
+          className="reveal max-w-md text-[1.05rem] leading-relaxed text-white/75"
           style={{ animationDelay: "0.28s" }}
         >
           Imran Chaudhry works in 3D animation, motion design, AI video, and
